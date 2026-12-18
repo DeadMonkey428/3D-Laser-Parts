@@ -1,0 +1,37 @@
+# 3D Raster Parts
+
+Sammlung von Steckmodellen (Sliceforms) zum Lasern: flache Platten mit Schlitzen, die ineinandergesteckt ein räumliches Raster-Modell ergeben – ohne Leim.
+
+![Kampfjet als Raster-Modell auf dem Ständer](kampfjet/bilder/ansicht.png)
+
+## Modelle
+
+| Modell | Material | Platten | Ordner |
+|---|---|---|---|
+| Kampfjet (Tarnkappen-Stil) mit Ständer, optional Lenkwaffen | 2 mm Pappelsperrholz | 2 × 400 × 300 mm | [kampfjet](kampfjet/) |
+
+## Aufbau eines Modellordners
+
+- `svg_platten/` – fertig angeordnete Platten zum Lasern (rot = schneiden, blau = gravieren)
+- `svg_bausatz/`, `svg_optional_*/` – jedes Teil einzeln als SVG
+- `dxf_bausatz/`, `dxf_optional_*/` – Quellteile als DXF (Grundlage für die Plattenanordnung)
+- `cad/` – SolidCraft-Modell, `bilder/` – Ansichten und Bauplan
+
+## Werkzeuge
+
+```sh
+# DXF-Teile -> einzelne SVGs
+python werkzeuge/dxf2svg.py kampfjet/dxf_bausatz kampfjet/svg_bausatz
+
+# Teile auf Platten anordnen (Standard 400 x 300 mm, andere Grösse als Argumente)
+python werkzeuge/nest.py kampfjet
+python werkzeuge/nest.py kampfjet 600 400
+```
+
+Benötigt Python 3 mit `numpy` und `pillow`.
+
+## Lasern
+
+1. Zuerst nur den **Prüfkamm** (Schlitze 1.8–2.2 mm) schneiden und testen, welcher Schlitz satt sitzt; bei Bedarf Kerf-Ausgleich in der Laser-Software anpassen.
+2. Haltestege und Kerf werden in der Laser-Software eingestellt, nicht in den Dateien.
+3. Rot = schneiden, Blau = gravieren (Teilenamen).
