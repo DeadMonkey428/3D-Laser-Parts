@@ -36,4 +36,12 @@ Benötigt Python 3 mit `numpy` und `pillow`.
 2. Haltestege und Kerf werden in der Laser-Software eingestellt, nicht in den Dateien.
 3. Rot = schneiden, Blau = gravieren (Teilenamen).
 
-Erprobte Einstellungen pro Laser und Material: [laserwerte](laserwerte/)
+## Laserwerte
+
+Erprobte Einstellungen, gesammelt in [laserwerte](laserwerte/).
+
+**100 W CO2-Laser**
+
+| Material | Dicke | Vorgang | Geschwindigkeit | Leistung max | Leistung min |
+|---|---|---|---|---|---|
+| Pappelsperrholz | 4 mm | Schneiden | 25 mm/s | 65 % | 20 % |
