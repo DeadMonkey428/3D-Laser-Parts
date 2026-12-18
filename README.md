@@ -1,14 +1,16 @@
 # 3D Laser Parts
 
-Sammlung von Steckmodellen (Sliceforms) zum Lasern: flache Platten mit Schlitzen, die ineinandergesteckt ein räumliches Raster-Modell ergeben – ohne Leim.
+Sammlung von Laser-Projekten: laserfertige Dateien, Quellmodelle, Werkzeuge und erprobte Laserwerte.
 
 ![Kampfjet als Raster-Modell auf dem Ständer](kampfjet/bilder/ansicht.png)
 
 ## Modelle
 
-| Modell | Material | Platten | Ordner |
-|---|---|---|---|
-| Kampfjet (Tarnkappen-Stil) mit Ständer, optional Lenkwaffen | 2 mm Pappelsperrholz | 2 × 400 × 300 mm | [kampfjet](kampfjet/) |
+| Modell | Art | Material | Platten | Ordner |
+|---|---|---|---|---|
+| Kampfjet (Tarnkappen-Stil) mit Ständer, optional Lenkwaffen | Steckmodell (Sliceform) | 2 mm Pappelsperrholz | 2 × 400 × 300 mm | [kampfjet](kampfjet/) |
+
+**Steckmodell (Sliceform):** flache Platten mit Schlitzen, die ineinandergesteckt ein räumliches Raster-Modell ergeben – ohne Leim.
 
 ## Aufbau eines Modellordners
 
