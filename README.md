@@ -35,3 +35,5 @@ Benötigt Python 3 mit `numpy` und `pillow`.
 1. Zuerst nur den **Prüfkamm** (Schlitze 1.8–2.2 mm) schneiden und testen, welcher Schlitz satt sitzt; bei Bedarf Kerf-Ausgleich in der Laser-Software anpassen.
 2. Haltestege und Kerf werden in der Laser-Software eingestellt, nicht in den Dateien.
 3. Rot = schneiden, Blau = gravieren (Teilenamen).
+
+Erprobte Einstellungen pro Laser und Material: [laserwerte](laserwerte/)
