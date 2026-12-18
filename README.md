@@ -1,4 +1,4 @@
-# 3D Raster Parts
+# 3D Laser Parts
 
 Sammlung von Steckmodellen (Sliceforms) zum Lasern: flache Platten mit Schlitzen, die ineinandergesteckt ein räumliches Raster-Modell ergeben – ohne Leim.
 
