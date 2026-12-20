@@ -47,3 +47,4 @@ Erprobte Einstellungen, gesammelt in [laserwerte](laserwerte/).
 | Material | Dicke | Vorgang | Geschwindigkeit | Leistung max | Leistung min | Air Assist |
 |---|---|---|---|---|---|---|
 | Pappelsperrholz | 4 mm | Schneiden | 25 mm/s | 65 % | 20 % | an |
+| Pappelsperrholz | 4 mm | Gravieren | 300 mm/s | 20 % | – | – |
