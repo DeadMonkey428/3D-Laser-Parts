@@ -9,6 +9,7 @@ Sammlung von Laser-Projekten: laserfertige Dateien, Quellmodelle, Werkzeuge und 
 | Modell | Art | Material | Platten | Ordner |
 |---|---|---|---|---|
 | Kampfjet (Tarnkappen-Stil) mit Ständer, optional Lenkwaffen | Steckmodell (Sliceform) | 2 mm Pappelsperrholz | 2 × 400 × 300 mm | [kampfjet](kampfjet/) |
+| Raumschiff (Sternenkreuzer mit Untertasse und zwei Gondeln) mit Ständer | Steckmodell (Sliceform) | 2 mm Pappelsperrholz | 3 × 400 × 300 mm | [raumschiff](raumschiff/) |
 
 **Steckmodell (Sliceform):** flache Platten mit Schlitzen, die ineinandergesteckt ein räumliches Raster-Modell ergeben – ohne Leim.
 
